@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paul Renaldi · Biotech × Software</title>
+<meta name="description" content="Paul Renaldi: B.Sc. Biotechnology student building bioinformatics tools, Android apps and hardware. Arignar Anna College (Arts & Science), Krishnagiri.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident student-builder, lab-notebook precision
+   IDEA: a lab notebook of builds, each project a labelled specimen card
+   PICTURE: a sequencing-trace style band of commits/bases behind the name
+   COLOUR: ink #0b1020, paper #f6f7fb, accent emerald #10b981, signal #f43f5e
+   LAYOUT: hero, featured six, more builds grid, skills, about, contact */
+:root{--bg:#0b1020;--card:#121a33;--line:#24304f;--ink:#e9edf7;--mute:#94a0bd;--acc:#10b981;--sig:#f43f5e;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.1;margin:0}
+.kick{font:500 13px var(--mono);color:var(--acc)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;height:60px}
+nav b{font-family:"Space Grotesk";font-size:18px}
+nav b span{color:var(--acc)}
+nav .l{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav .l a{text-decoration:none;color:var(--mute);font-size:14px;padding:6px 10px;border-radius:8px}
+nav .l a:hover{color:var(--ink);background:var(--card)}
+@media(max-width:600px){nav .l a:not(.gh){display:none}}
+</style>
+<nav><div class="wrap"><b>paul<span>.</span>renaldi</b><div class="l"><a href="#work">Work</a><a href="#more">More builds</a><a href="#skills">Skills</a><a href="#about">About</a><a class="gh" href="https://github.com/renaldibosco">GitHub ↗</a></div></div></nav>
+
+<style>
+.hero{position:relative;padding:90px 0 70px;overflow:hidden}
+.trace{position:absolute;inset:0;opacity:.18;pointer-events:none}
+.hero h1{font-size:clamp(40px,7vw,76px);letter-spacing:-1.5px;margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.hero p{max-width:640px;color:var(--mute);font-size:18px;margin:0}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--line)}
+.btn.p{background:var(--acc);color:#04140d;border-color:var(--acc)}
+.btn:hover{transform:translateY(-2px)}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.facts span{font:500 13px var(--mono);color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:6px 12px}
+.facts b{color:var(--ink)}
+</style>
+<header class="hero">
+  <svg class="trace" id="trace" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <div class="wrap" style="position:relative">
+    <div class="kick">// B.Sc. Biotechnology × self-taught software &amp; hardware</div>
+    <h1>I build tools where <em>biology</em><br>meets code.</h1>
+    <p>I'm Paul Renaldi (Reno), a first-year biotechnology student at Arignar Anna College (Arts &amp; Science), Krishnagiri. I make bioinformatics tools, Android apps and ESP32 hardware, and I'm working towards a career in cybersecurity.</p>
+    <div class="cta">
+      <a class="btn p" href="https://dna-primer-web.vercel.app">🧬 Try DNA Primer</a>
+      <a class="btn" href="https://github.com/renaldibosco">GitHub profile</a>
+      <a class="btn" href="#work">See projects ↓</a>
+    </div>
+    <div class="facts"><span><b>30+</b> repositories</span><span><b>10+</b> Android apps</span><span><b>PGDCA</b> completed</span><span><b>Python · Kotlin · JS · C++</b></span></div>
+  </div>
+</header>
+
+<style>
+section{padding:70px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(28px,4vw,40px);margin:8px 0 26px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--acc);transform:translateY(-3px)}
+.card .tag{font:500 12px var(--mono);color:var(--acc)}
+.card h3{font-size:21px;margin:8px 0}
+.card p{color:var(--mute);font-size:15px;margin:0 0 14px;flex:1}
+.card .st{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.card .st span{font:500 11.5px var(--mono);background:#0b1020;border:1px solid var(--line);border-radius:6px;padding:3px 7px;color:var(--mute)}
+.card .lk{display:flex;gap:14px;font-size:14px;font-weight:600}
+.card .lk a{text-decoration:none;color:var(--acc)}
+.card.big{grid-column:span 2}
+@media(max-width:600px){.card.big{grid-column:auto}}
+</style>
+<section id="work"><div class="wrap">
+  <div class="kick">// featured</div>
+  <h2>Selected work</h2>
+  <div class="grid" id="featured"></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <div class="kick">// lab notebook</div>
+  <h2>More builds</h2>
+  <div class="grid" id="others"></div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sk div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.sk h3{font-size:17px;margin-bottom:8px}
+.sk p{margin:0;color:var(--mute);font-size:14.5px}
+</style>
+<section id="skills"><div class="wrap">
+  <div class="kick">// toolkit</div>
+  <h2>Skills</h2>
+  <div class="sk">
+    <div><h3>Bioinformatics</h3><p>PCR primer design (Primer3 method, nearest-neighbour Tm), NCBI E-utilities and Primer-BLAST, FASTA/GenBank parsing, ORFs, gel analysis</p></div>
+    <div><h3>Android</h3><p>Kotlin, WebView hybrid apps, TextToSpeech, camera, notifications, GitHub Actions APK builds and releases</p></div>
+    <div><h3>Web &amp; backend</h3><p>HTML, CSS, JavaScript, three.js, Python FastAPI, Vercel serverless, SQL (AlaSQL)</p></div>
+    <div><h3>Hardware</h3><p>ESP32, Arduino, Raspberry Pi, OLED displays, motor drivers, Bluetooth and Wi-Fi control</p></div>
+  </div>
+</div></section>
+
+<style>
+.ab{display:grid;grid-template-columns:1.2fr .8fr;gap:24px}
+@media(max-width:800px){.ab{grid-template-columns:1fr}}
+.ab p{color:var(--mute);margin:0 0 14px}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{padding:12px 0 12px 22px;border-left:2px solid var(--line);position:relative}
+.tl li:before{content:"";position:absolute;left:-7px;top:18px;width:12px;height:12px;border-radius:50%;background:var(--acc)}
+.tl b{display:block}
+.tl span{color:var(--mute);font-size:14px}
+</style>
+<section id="about"><div class="wrap">
+  <div class="kick">// about</div>
+  <h2>About me</h2>
+  <div class="ab">
+    <div>
+      <p>I studied PCB (Physics, Chemistry, Biology) in 12th and finished a PGDCA. Now I'm doing B.Sc. Biotechnology, and I build software on the side, learning from CS50, fast.ai and Kaggle.</p>
+      <p>My current focus is <b style="color:var(--ink)">an Indian dry-lab platform</b>: free, phone-friendly bioinformatics tools for students and small labs, starting with PCR primer design and a Bacillus knowledge base.</p>
+      <p>Long term, I want to work in <b style="color:var(--ink)">cybersecurity</b>, and I'm starting with Python and defensive security practice.</p>
+    </div>
+    <ul class="tl">
+      <li><b>B.Sc. Biotechnology (2026 –)</b><span>Arignar Anna College (Arts &amp; Science), Krishnagiri</span></li>
+      <li><b>DNA Primer at the department expo</b><span>Presented to school students, December 2026</span></li>
+      <li><b>PGDCA</b><span>Post Graduate Diploma in Computer Applications</span></li>
+      <li><b>Higher Secondary (PCB)</b><span>Physics, Chemistry, Biology</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:40px 0 60px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+</style>
+<footer><div class="wrap">
+  <div><b style="color:var(--ink)">Paul Renaldi</b> · Krishnagiri, Tamil Nadu</div>
+  <div><a href="https://github.com/renaldibosco">github.com/renaldibosco</a></div>
+</div></footer>
+
+<script>
+{
+const G="https://github.com/renaldibosco/";
+const featured=[
+ {t:"Bioinformatics · Web",n:"DNA Primer Web",d:"Design PCR primers in the browser with the Primer3 method, NCBI search and Primer-BLAST checks, a gel electrophoresis simulator and a DNA quiz. Presented at the department expo.",s:["JavaScript","Vercel","NCBI API"],live:"https://dna-primer-web.vercel.app",code:G+"dna-primer-web-"},
+ {t:"Bioinformatics · Android",n:"Dry Lab",d:"From DNA sequence to gel result on a phone: genes, ORFs, primers, PCR program, expected gel, and band measurement from a gel photo.",s:["Kotlin","JS","Offline"],code:G+"dry-lab-",dl:G+"dry-lab-/releases/latest"},
+ {t:"Language design",n:"Echo",d:"An English-like programming language for biology, with built-in sequence tools, statistics and logic gates. Runs on PC and Android.",s:["Python","Interpreter","Android"],code:G+"echo-lang"},
+ {t:"Science · Android",n:"Colorimeter",d:"Turns a phone camera into a colorimeter using the Beer-Lambert law, with blank, standards and a calibration line.",s:["Kotlin","Camera"],code:G+"colorimeter"},
+ {t:"Maker tools · Android",n:"Pablo's IDE",d:"All-in-one helper for Arduino, ESP32, Pico and Raspberry Pi: blueprints, pin assignment, wiring diagrams, pin checker and power calculator.",s:["Kotlin","12 boards"],code:G+"pablo",dl:G+"pablo/releases/latest/download/PablosIDE.apk"},
+ {t:"Android",n:"Holy Bible",d:"Offline Bible in English, Tamil and Odia with read-aloud, verse highlights, notes, scripture alarm and voice navigation.",s:["Kotlin","TTS","3 languages"],code:G+"bible",dl:G+"bible/releases/latest/download/HolyBible.apk"}
+];
+const others=[
+ {t:"Game · Web",n:"Reno Rush",d:"Open-world 3D city driving game in the browser, built with three.js.",s:["three.js"],code:G+"reno-rush"},
+ {t:"Fitness · Android",n:"NrXFitz",d:"Gym and fight-training app with programs, a fast workout logger and timers.",s:["Android"],code:G+"fitx"},
+ {t:"Hardware",n:"Echo Bot",d:"Pocket desk companion with ESP32 that fits in a 10×10 cm switch box.",s:["ESP32","C++"],code:G+"echo-bot"},
+ {t:"Hardware",n:"OLED Lyrics",d:"ESP32 + 0.96\" OLED showing animated, timed lyrics in sync with a song on the phone.",s:["ESP32","SSD1306"],code:G+"Oled-0.96"},
+ {t:"Business · Android",n:"Noor Bakery Inventory",d:"SQL-based bakery inventory demo for a client, on web and Android.",s:["SQL","JS"],code:G+"inventory-for-bakery"},
+ {t:"Markets · Android",n:"BlazeFX & Reno's BOF",d:"Live breakout-failure scanners for forex and Indian indices.",s:["Kotlin"],code:G+"blazefx"},
+ {t:"Productivity · Android",n:"Wake Plan",d:"Every night the phone asks for tomorrow's plan and wakes you with it.",s:["Kotlin"],code:G+"WakePlan"},
+ {t:"Assistant · Android",n:"Echo Assistant",d:"Voice assistant for Android powered by Gemini, with speech in and out.",s:["Kotlin","Gemini"],code:G+"echo"},
+ {t:"Coming soon",n:"Velocara · Game 1",d:"My next game project.",s:["In development"],code:G+"operation-black-vector"}
+];
+const esc=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const card=p=>`<article class="card${p.big?" big":""}"><div class="tag">${esc(p.t)}</div><h3>${esc(p.n)}</h3><p>${esc(p.d)}</p><div class="st">${p.s.map(x=>`<span>${esc(x)}</span>`).join("")}</div><div class="lk">${p.live?`<a href="${p.live}">Live ↗</a>`:""}${p.dl?`<a href="${p.dl}">Download ↗</a>`:""}<a href="${p.code}">Code ↗</a></div></article>`;
+document.getElementById("featured").innerHTML=featured.map(card).join("");
+document.getElementById("others").innerHTML=others.map(card).join("");
+const sv=document.getElementById("trace");
+const draw=()=>{const W=sv.clientWidth,H=sv.clientHeight,cols=["#10b981","#f43f5e","#f59e0b","#3b82f6"];let s="";
+ for(let k=0;k<4;k++){let d="M0 "+H*0.6;for(let x=0;x<=W;x+=14){const y=H*0.62-Math.abs(Math.sin(x/38+k*1.7)*Math.cos(x/97+k))*H*0.42*(0.5+((x*7+k*13)%17)/34);d+=" L"+x+" "+y.toFixed(1);}
+ s+=`<path d="${d}" fill="none" stroke="${cols[k]}" stroke-width="1.6"/>`;}
+ sv.setAttribute("viewBox",`0 0 ${W} ${H}`);sv.innerHTML=s;};
+new ResizeObserver(draw).observe(sv);
+}
+</script>
+</body>
+</html>
