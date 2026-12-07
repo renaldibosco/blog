@@ -172,7 +172,7 @@ const others=[
  {t:"Markets · Android",n:"BlazeFX & Reno's BOF",d:"Live breakout-failure scanners for forex and Indian indices.",s:["Kotlin"],code:G+"blazefx"},
  {t:"Productivity · Android",n:"Wake Plan",d:"Every night the phone asks for tomorrow's plan and wakes you with it.",s:["Kotlin"],code:G+"WakePlan"},
  {t:"Assistant · Android",n:"Echo Assistant",d:"Voice assistant for Android powered by Gemini, with speech in and out.",s:["Kotlin","Gemini"],code:G+"echo"},
- {t:"Coming soon",n:"Velocara · Game 1",d:"My next game project.",s:["In development"],code:G+"operation-black-vector"}
+ {t:"Coming soon",n:"Velocara · Game 1",d:"My next game project.",s:["In development"],code:G+"velocara"}
 ];
 const esc=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const card=p=>`<article class="card${p.big?" big":""}"><div class="tag">${esc(p.t)}</div><h3>${esc(p.n)}</h3><p>${esc(p.d)}</p><div class="st">${p.s.map(x=>`<span>${esc(x)}</span>`).join("")}</div><div class="lk">${p.live?`<a href="${p.live}">Live ↗</a>`:""}${p.dl?`<a href="${p.dl}">Download ↗</a>`:""}<a href="${p.code}">Code ↗</a></div></article>`;
